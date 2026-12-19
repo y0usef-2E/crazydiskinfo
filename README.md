@@ -18,19 +18,7 @@ CrazyDiskInfo is an interactive TUI S.M.A.R.T viewer for Unix systems.
 ```
 
 ## Build and Run
+```bash
+./build.sh
+./install.sh
 ```
-$ mkdir build
-$ cd build
-$ cmake ..
-$ make && make install
-$ sudo crazy
-```
-
-### Binary Package
-Debian package is available from [OBS(Open Build Service)](https://build.opensuse.org/package/show/home:tsuroot/CrazyDiskInfo)  
-Direct Links:  
-[Debian_8.0](http://download.opensuse.org/repositories/home:/tsuroot/Debian_8.0/)  
-Ubuntu [14.04](http://download.opensuse.org/repositories/home:/tsuroot/xUbuntu_14.04/)/[16.04](http://download.opensuse.org/repositories/home:/tsuroot/xUbuntu_16.04/)/[16.10](http://download.opensuse.org/repositories/home:/tsuroot/xUbuntu_16.10/)  
-
-I requested for tSU-RooT.
-Thank you very much for your accept with my request.
